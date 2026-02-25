@@ -1,0 +1,16 @@
+<!-- alt + shift + f para organizar la tabla -->
+| comando                                                                 | funcion                             |
+|-------------------------------------------------------------------------|-------------------------------------|
+| node -v                                                                 | Version de Node Js                  |
+| npm install -g @angular/cli                                             | Instalar ultima version de Angular  |
+| Set-ExecutionPolicy RemoteSigned -Scope CurrentUser                     | Habilitar Permisos                  |
+| cls                                                                     | Comando para limpiar consola        |
+| ng version                                                              | Verificar version de Angular        |
+| git init                                                                | Iniciar repositorio                 |
+| git status                                                              | Verificar el estado de mis archivos |
+| git add .                                                               | Agregamos archivos al git           |
+| git commit -m "V1_Angular"                                              | Sellamos los archivos para enviar   |
+| git remote add origin https://github.com/Chopann/web_2_2026_1_front.git | Enlazar repositorio                 |
+| git remote -v                                                           | Verificar repositorio remoto        |
+| git push                                                                | Enviar al repositorio remoto        |
+| ng new mi-primer-angular --standalone --routing --style=css             | Crear proyecto                      |
